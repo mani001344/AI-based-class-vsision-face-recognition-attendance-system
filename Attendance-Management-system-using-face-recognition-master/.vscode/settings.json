@@ -1,0 +1,7 @@
+{
+    "python.pythonPath": "C:\\Users\\patel\\AppData\\Local\\Programs\\Python\\Python36-32\\python.exe",
+    "extensions.ignoreRecommendations": true,
+    "debug.allowBreakpointsEverywhere": true,
+    "files.autoSave": "afterDelay",
+    "files.autoSaveDelay": 1000
+}
